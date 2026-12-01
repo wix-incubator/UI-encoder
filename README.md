@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/paper-coming%20soon-lightgrey" alt="paper: coming soon">
+  <a href="https://arxiv.org/abs/2611.41319"><img src="https://img.shields.io/badge/arXiv-2611.41319-b31b1b" alt="arXiv 2611.41319"></a>
   <a href="https://huggingface.co/Wix/ui-encoder-ours"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20encoders-5%20checkpoints-ffcc4d" alt="encoders on Hugging Face"></a>
   <a href="https://huggingface.co/datasets/Wix/ui-components"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20data-9%2C000%20pages-ffcc4d" alt="dataset on Hugging Face"></a>
   <img src="https://img.shields.io/badge/python-3.12-3776ab" alt="python 3.12">
@@ -332,7 +332,17 @@ packed predictor. The pretraining loop itself is not part of this release.
 
 ## Citation
 
-Citation metadata will be added with the camera-ready version.
+```bibtex
+@misc{otmazgin2026masking,
+  title         = {Masking by Design: Component-Conditioned Pretraining for User Interfaces},
+  author        = {Shon Otmazgin and Shahar Nahum and Adi Dick-Charnilas and Gershon Goland and Amit Israeli and Gilad Barkan},
+  year          = {2026},
+  eprint        = {2611.41319},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2611.41319}
+}
+```
 
 ## License
 
